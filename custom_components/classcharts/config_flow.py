@@ -1,3 +1,10 @@
+# SPDX-FileCopyrightText: 2026 Simon Browne (skid88)
+# SPDX-FileCopyrightText: 2019 - 2025 Joakim Sørensen @ludeeus
+# SPDX-FileCopyrightText: 2026 Aman Sandhu (aman-sandhu)
+# SPDX-License-Identifier: GPL-3.0-only AND MIT
+# Original project: https://github.com/skid88/Classcharts
+# See LICENSING.md for the scope of GPL and retained MIT portions.
+
 """The Class Charts integration."""
 import logging
 import asyncio

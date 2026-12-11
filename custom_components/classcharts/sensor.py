@@ -1,3 +1,9 @@
+# SPDX-FileCopyrightText: 2026 Simon Browne (skid88)
+# SPDX-FileCopyrightText: 2026 Aman Sandhu (aman-sandhu)
+# SPDX-License-Identifier: GPL-3.0-only AND MIT
+# Original project: https://github.com/skid88/Classcharts
+# See LICENSING.md for the scope of GPL and retained MIT portions.
+
 from __future__ import annotations
 import logging
 from datetime import datetime

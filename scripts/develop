@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 
+# SPDX-FileCopyrightText: 2019 - 2025 Joakim Sørensen @ludeeus
+# SPDX-License-Identifier: MIT
+
 set -e
 
 cd "$(dirname "$0")/.."

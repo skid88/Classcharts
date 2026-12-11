@@ -186,4 +186,19 @@ If you encounter any issues or have feature requests, please open an [Issue](htt
 ---
 
 ## 📝 License
-This project is for personal use and is not an official Class Charts product.
+Originally developed and maintained by **Simon Browne (skid88)**.
+Copyright (c) 2026 Simon Browne (skid88), for his original work.
+
+From this change, Simon's original project code and future original additions use
+**GPL-3.0-only**; see the full [LICENSE](LICENSE). Retained template and third-party
+portions remain **MIT** licensed. Both sets of obligations apply to their respective
+portions; MIT is not an alternative licence for the entire current project.
+
+The structure and development scripts derive from
+[Joakim Sørensen's integration blueprint](https://github.com/ludeeus/integration_blueprint).
+Thanks to [Aman Sandhu](https://github.com/aman-sandhu) for behaviour balance and
+reauthentication contributions, retained under MIT.
+
+Earlier MIT releases keep their MIT permissions. Forks, redistribution and commercial
+use are permitted subject to the applicable licences and retention of required notices.
+See [LICENSING.md](LICENSING.md) for attribution, licence scope and provenance limits.
